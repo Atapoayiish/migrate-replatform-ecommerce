@@ -1,0 +1,1 @@
+CREATE TABLE orders(id INT PRIMARY KEY, product VARCHAR(100)); INSERT INTO orders VALUES(1,'Jumia Phone');

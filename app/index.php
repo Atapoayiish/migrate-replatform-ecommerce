@@ -1,0 +1,1 @@
+<?php echo "Jumia Ghana - Magento on EKS | Image from S3 | Order DB: RDS MySQL 8.0"; ?>

@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+.terraform.lock.hcl
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# AWS / Keys
+*.pem
+*.key
+*.env
+.env
+
+# OS / VS Code
+.DS_Store
+.vscode/
+*.log
+
+# Python (we do not use Python in this project, but keep it clean)
+__pycache__/
+*.pyc
